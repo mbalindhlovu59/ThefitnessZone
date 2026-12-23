@@ -1,0 +1,218 @@
+index.html
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The FitnessZone | Home</title>
+
+    <style>
+
+        /* Main website styling */
+
+        body {
+
+            margin: 0;
+
+            font-family: Arial, sans-serif;
+
+            background-color: #171717;
+
+            color: white;
+
+        }
+
+        /* Website header */
+
+        header {
+
+            background-color: black;
+
+            padding: 20px;
+
+            text-align: center;
+
+        }
+
+        header h1 {
+
+            color: #e32636;
+
+        }
+
+        /* Navigation menu */
+
+        nav a {
+
+            color: white;
+
+            text-decoration: none;
+
+            margin: 12px;
+
+        }
+
+        nav a:hover {
+
+            color: #e32636;
+
+        }
+
+        /* Main homepage section */
+
+        main {
+
+            text-align: center;
+
+            padding: 50px 20px;
+
+        }
+
+        main h2 {
+
+            color: #e32636;
+
+            font-size: 2.5rem;
+
+        }
+
+        main p {
+
+            line-height: 1.8;
+
+            max-width: 600px;
+
+            margin: 20px auto;
+
+        }
+
+        /* Gym image */
+
+        img {
+
+            width: 70%;
+
+            max-width: 600px;
+
+            height: auto;
+
+            border-radius: 12px;
+
+            display: block;
+
+            margin: 20px auto;
+
+        }
+
+        /* Join button */
+
+        .join-button {
+
+            display: inline-block;
+
+            background-color: #e32636;
+
+            color: white;
+
+            padding: 14px 25px;
+
+            text-decoration: none;
+
+            border-radius: 5px;
+
+        }
+
+        /* Website footer */
+
+        footer {
+
+            background-color: black;
+
+            text-align: center;
+
+            padding: 20px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Website header -->
+
+    <header>
+
+        <h1>THE FITNESSZONE</h1>
+
+        <!-- Navigation menu -->
+
+        <nav>
+
+            <a href="index.html">Home</a>
+
+            <a href="classes.html">Classes</a>
+
+            <a href="membership.html">Membership</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+    </header>
+
+    <!-- Main homepage content -->
+
+    <main>
+
+        <section>
+
+            <h2>STAY HEALTHY.FEEL CONFIDENT ALWAYS.</h2>
+
+            <p>
+
+                Welcome to The FitnessZone!
+
+                Your fitness journey starts here.
+
+                Build strength, improve your health
+
+                and achieve your fitness goals.
+
+            </p>
+
+            <!-- Gym image -->
+
+            <img
+
+                src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48"
+
+                alt="Modern gym with fitness equipment">
+
+            <a href="membership.html" class="join-button">
+
+                JOIN US TODAY
+
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- Website footer -->
+
+    <footer>
+
+        <p>&copy; 2026 The FitnessZone. All rights reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>
