@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The FitnessZone | Contact</title>
+</head>
+
+<body style="background-color:#171717; color:white; font-family:Arial; text-align:center;">
+
+    <h1 style="color:#168BFF;">CONTACT US</h1>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="classes.html">Classes</a> |
+        <a href="membership.html">Membership</a> |
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <h2>Get In Touch</h2>
+
+    <p>We would love to hear from you!</p>
+
+    <p>Email: info@thefitnesszone.com</p>
+
+    <p>Phone: 089 962 0874</p>
+
+    <p>Visit The FitnessZone and start your fitness journey today!</p>
+
+    <footer>
+        <p>&copy; 2026 The FitnessZone</p>
+    </footer>
+
+</body>
+</html>
