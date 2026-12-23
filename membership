@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The FitnessZone | Membership</title>
+</head>
+
+<body style="background-color:#171717; color:white; font-family:Arial; text-align:center;">
+
+    <h1 style="color:#ff7900;">MEMBERSHIP PLANS</h1>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="classes.html">Classes</a> |
+        <a href="membership.html">Membership</a> |
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <h2>Join The FitnessZone</h2>
+
+    <h3>Basic Membership</h3>
+    <p>Access to the gym and fitness equipment.</p>
+
+    <h3>Standard Membership</h3>
+    <p>Gym access and selected fitness classes.</p>
+
+    <h3>Premium Membership</h3>
+    <p>Full gym access, classes and personal training support.</p>
+
+    <footer>
+        <p>&copy; 2026 The FitnessZone</p>
+    </footer>
+
+</body>
+</html>
